@@ -5,5 +5,5 @@ class Solution:
         maxSoFar = -1
         for i in range(len(arr) - 1, 0, -1):
             maxSoFar = max(maxSoFar, arr[i])
-            rightMaxArr[i -1] = maxSoFar
+            rightMaxArr[i - 1] = maxSoFar
         return rightMaxArr
