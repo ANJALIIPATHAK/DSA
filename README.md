@@ -86,6 +86,7 @@
 | [1046-last-stone-weight](https://github.com/ANJALIIPATHAK/DSA/tree/master/1046-last-stone-weight) |
 | [1052-grumpy-bookstore-owner](https://github.com/ANJALIIPATHAK/DSA/tree/master/1052-grumpy-bookstore-owner) |
 | [1127-last-stone-weight](https://github.com/ANJALIIPATHAK/DSA/tree/master/1127-last-stone-weight) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/ANJALIIPATHAK/DSA/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/ANJALIIPATHAK/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1472-design-browser-history](https://github.com/ANJALIIPATHAK/DSA/tree/master/1472-design-browser-history) |
 | [1598-crawler-log-folder](https://github.com/ANJALIIPATHAK/DSA/tree/master/1598-crawler-log-folder) |
