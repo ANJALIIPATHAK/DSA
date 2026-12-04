@@ -1,18 +1,16 @@
 class MyHashSet:
 
     def __init__(self):
-        self.hashSet = []
+        self.hashSet = [False] * 1000001
 
     def add(self, key: int) -> None:
-        if key not in self.hashSet:
-            self.hashSet.append(key)
+        self.hashSet[key] = True
 
     def remove(self, key: int) -> None:
-        if key in self.hashSet:
-            self.hashSet.remove(key)
+        self.hashSet[key] = False
 
     def contains(self, key: int) -> bool:
-        return key in self.hashSet
+        return self.hashSet[key]
         
 # Your MyHashSet object will be instantiated and called as such:
 # obj = MyHashSet()
