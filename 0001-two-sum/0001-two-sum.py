@@ -3,7 +3,8 @@ class Solution:
         numMap = {}
         for i in range(0, len(nums)):
             numMap[nums[i]] = i
+        
         for i in range(0, len(nums)):
-            diff = target - nums[i]
-            if diff in numMap and numMap[diff] != i:
-                return [i, numMap[diff]]
+            difference = target - nums[i]
+            if difference in numMap and numMap[difference] != i:
+                return [i, numMap[difference]]
