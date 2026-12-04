@@ -186,6 +186,7 @@
 | [0271-encode-and-decode-strings](https://github.com/ANJALIIPATHAK/DSA/tree/master/0271-encode-and-decode-strings) |
 | [0299-bulls-and-cows](https://github.com/ANJALIIPATHAK/DSA/tree/master/0299-bulls-and-cows) |
 | [0344-reverse-string](https://github.com/ANJALIIPATHAK/DSA/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/ANJALIIPATHAK/DSA/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/ANJALIIPATHAK/DSA/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/ANJALIIPATHAK/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/ANJALIIPATHAK/DSA/tree/master/0443-string-compression) |
@@ -332,6 +333,7 @@
 | [0287-find-the-duplicate-number](https://github.com/ANJALIIPATHAK/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/ANJALIIPATHAK/DSA/tree/master/0344-reverse-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ANJALIIPATHAK/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/ANJALIIPATHAK/DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/ANJALIIPATHAK/DSA/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/ANJALIIPATHAK/DSA/tree/master/0567-permutation-in-string) |
 | [0658-find-k-closest-elements](https://github.com/ANJALIIPATHAK/DSA/tree/master/0658-find-k-closest-elements) |
@@ -351,6 +353,7 @@
 | [0118-pascals-triangle](https://github.com/ANJALIIPATHAK/DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ANJALIIPATHAK/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ANJALIIPATHAK/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0392-is-subsequence](https://github.com/ANJALIIPATHAK/DSA/tree/master/0392-is-subsequence) |
 | [1013-fibonacci-number](https://github.com/ANJALIIPATHAK/DSA/tree/master/1013-fibonacci-number) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/ANJALIIPATHAK/DSA/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
 ## Recursion
