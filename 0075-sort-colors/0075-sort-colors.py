@@ -7,9 +7,9 @@ class Solution:
         for num in nums:
             countArr[num] += 1
 
-        index = 0
-        for i in range(3):
-            while countArr[i]:
-                nums[index] = i
-                index += 1
-                countArr[i] -= 1
+        write = 0
+        for color in range(3):
+            while countArr[color]:
+                nums[write] = color
+                countArr[color] -= 1
+                write += 1
