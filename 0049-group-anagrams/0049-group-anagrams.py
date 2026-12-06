@@ -7,5 +7,5 @@ class Solution:
             for char in word:
                 charArr[ord(char) - ord("a")] += 1
             strMap[tuple(charArr)].append(word)
-        
+
         return list(strMap.values())
