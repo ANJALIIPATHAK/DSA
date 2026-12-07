@@ -4,13 +4,13 @@ class Solution:
         cols = defaultdict(set)
         squares = defaultdict(set)
 
-        for row in range(0, 9):
-            for col in range(0, 9):
-                if board[row][col] == ".":
+        for r in range(0, 9):
+            for c in range(0, 9):
+                if board[r][c] == ".":
                     continue
-                if board[row][col] in rows[row] or board[row][col] in cols[col] or board[row][col] in squares[(row//3, col//3)]:
+                elif board[r][c] in rows[r] or board[r][c] in cols[c] or board[r][c] in squares[(r//3, c//3)]:
                     return False
-                rows[row].add(board[row][col])
-                cols[col].add(board[row][col])
-                squares[(row//3, col//3)].add(board[row][col])
+                rows[r].add(board[r][c])
+                cols[c].add(board[r][c])
+                squares[(r//3, c//3)].add(board[r][c])
         return True
