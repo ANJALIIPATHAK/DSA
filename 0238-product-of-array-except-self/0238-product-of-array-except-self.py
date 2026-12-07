@@ -1,19 +1,18 @@
 class Solution:
     def productExceptSelf(self, nums: List[int]) -> List[int]:
-        prefix = 1
-        preArr = [1] * len(nums)
+        rightPrefixArr = [1] * len(nums)
+        rightPrefix = 1
         for i in range(1, len(nums)):
-            prefix *= nums[i - 1]
-            preArr[i] = prefix
+            rightPrefix *= nums[i - 1]
+            rightPrefixArr[i] = rightPrefix
 
-        postfix = 1
-        postArr = [1] * len(nums)
+        leftPrefixArr = [1] * len(nums)
+        leftPrefix = 1
         for i in range(len(nums) - 2, -1, -1):
-            postfix *= nums[i + 1]
-            postArr[i] = postfix
+            leftPrefix *= nums[i + 1]
+            leftPrefixArr[i] = leftPrefix
 
         res = []
         for i in range(0, len(nums)):
-            res.append(preArr[i] * postArr[i])
-        
+            res.append(rightPrefixArr[i] * leftPrefixArr[i])
         return res
