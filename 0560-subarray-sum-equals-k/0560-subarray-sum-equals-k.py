@@ -1,13 +1,12 @@
 class Solution:
     def subarraySum(self, nums: List[int], k: int) -> int:
         res = 0
-        prefix = 0
-        prefixMap = {}
+        currSum = 0
+        prefixSumMap = {0 : 1}
 
-        for i in range(0, len(nums)):
-            prefixMap[prefix] = 1 + prefixMap.get(prefix, 0)
-            prefix += nums[i]
-
-            if(prefix - k) in prefixMap:
-                res += prefixMap[prefix - k]
+        for num in nums:
+            currSum += num
+            diff = currSum - k
+            res += prefixSumMap.get(diff, 0)
+            prefixSumMap[currSum] = 1 + prefixSumMap.get(currSum, 0)
         return res
