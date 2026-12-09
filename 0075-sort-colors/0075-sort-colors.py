@@ -17,4 +17,3 @@ class Solution:
                 twoBoundary -= 1
             else:
                 i += 1
-        
