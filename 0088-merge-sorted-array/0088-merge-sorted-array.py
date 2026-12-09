@@ -3,23 +3,20 @@ class Solution:
         """
         Do not return anything, modify nums1 in-place instead.
         """
-        ptr1 = 0
-        ptr2 = 0
-        res = []
+        write = m + n - 1
+        ptr1 = m - 1
+        ptr2 = n - 1
 
-        while ptr1 < m and ptr2 < n:
-            if nums1[ptr1] <= nums2[ptr2]:
-                res.append(nums1[ptr1])
-                ptr1 += 1
+        while ptr1 >= 0 and ptr2 >= 0:
+            if nums1[ptr1] >= nums2[ptr2]:
+                nums1[write] = nums1[ptr1]
+                ptr1 -= 1
             else:
-                res.append(nums2[ptr2])
-                ptr2 += 1
+                nums1[write] = nums2[ptr2]
+                ptr2 -= 1
+            write -= 1
 
-        if ptr1 < m:
-            res += (nums1[ptr1 : m])
-        if ptr2 < n:
-            res += (nums2[ptr2 : n])
-        
-        
-        for i in range(0, len(res)):
-            nums1[i] = res[i]
+        while ptr2 >= 0:
+            nums1[write] = nums2[ptr2]
+            ptr2 -= 1
+            write -= 1
