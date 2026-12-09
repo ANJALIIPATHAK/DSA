@@ -13,7 +13,6 @@ class Solution:
         res = []
         for i in range(len(countArr) - 1, 0, -1):
             for num in countArr[i]:
+                res.append(num)
                 if len(res) == k:
                     return res
-                res.append(num)
-        return res
