@@ -4,14 +4,14 @@ class MyHashMap:
         self.hashMap = [-1] * 1000001
 
     def put(self, key: int, value: int) -> None:
-      self.hashMap[key] = value
+        self.hashMap[key] = value
 
     def get(self, key: int) -> int:
-       return self.hashMap[key]
+        return self.hashMap[key]
 
     def remove(self, key: int) -> None:
         self.hashMap[key] = -1
-
+    
 # Your MyHashMap object will be instantiated and called as such:
 # obj = MyHashMap()
 # obj.put(key,value)
