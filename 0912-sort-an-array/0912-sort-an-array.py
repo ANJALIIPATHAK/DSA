@@ -15,7 +15,7 @@ class Solution:
                     arr[i] = rightArr[k]
                     k += 1
                 i += 1
-
+            
             while j < len(leftArr):
                 arr[i] = leftArr[j]
                 j += 1
@@ -26,7 +26,8 @@ class Solution:
                 k += 1
                 i += 1
             return arr
-            
+
+
         def mergeSort(arr, l, r):
             if l == r:
                 return arr
@@ -35,5 +36,5 @@ class Solution:
             mergeSort(arr, m + 1, r)
             merge(arr, l, m, r)
             return arr
-
-        return mergeSort(nums, 0, len(nums) - 1)        
+        
+        return mergeSort(nums, 0, len(nums) - 1)
