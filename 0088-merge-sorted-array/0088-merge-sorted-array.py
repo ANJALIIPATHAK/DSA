@@ -15,9 +15,9 @@ class Solution:
                 res.append(nums2[ptr2])
                 ptr2 += 1
 
-        if ptr1 <= m - 1:
+        if ptr1 < m:
             res += (nums1[ptr1 : m])
-        if ptr2 <= n - 1:
+        if ptr2 < n:
             res += (nums2[ptr2 : n])
         
         
