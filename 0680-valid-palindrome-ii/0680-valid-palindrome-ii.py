@@ -3,12 +3,11 @@ class Solution:
         left = 0
         right = len(s) - 1
 
-        while(left < right):
+        while left < right:
             if s[left] != s[right]:
-                skipL = s[left + 1 : right + 1]
-                skipR = s[left : right]
-                return (skipL == skipL[::-1] or skipR == skipR[::-1])
+                skipLeft = s[left + 1 : right + 1]
+                skipRight = s[left : right]
+                return skipLeft == skipLeft[::-1] or skipRight == skipRight[::-1]
             left += 1
             right -= 1
         return True
-        
