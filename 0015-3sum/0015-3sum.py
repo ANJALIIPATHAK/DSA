@@ -1,7 +1,7 @@
 class Solution:
     def threeSum(self, nums: List[int]) -> List[List[int]]:
-        nums = sorted(nums)
         res = []
+        nums = sorted(nums)
 
         for i in range(0, len(nums)):
             if i > 0 and nums[i] == nums[i - 1]:
@@ -23,3 +23,4 @@ class Solution:
                     while left < right and nums[right] == nums[right + 1]:
                         right -= 1
         return res
+                
