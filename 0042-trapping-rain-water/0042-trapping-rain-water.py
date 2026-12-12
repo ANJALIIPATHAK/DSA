@@ -2,22 +2,20 @@ class Solution:
     def trap(self, height: List[int]) -> int:
         if not height:
             return 0
-
+        
         water = 0
         left = 0
         right = len(height) - 1
-        maxLeft = height[left]
-        maxRight = height[right]
+        leftMax = height[left]
+        rightMax = height[right]
 
-        while(left < right):
-            if maxLeft <= maxRight:
+        while left < right:
+            if height[left] <= height[right]:
+                leftMax = max(leftMax, height[left])
+                water += leftMax - height[left]
                 left += 1
-                maxLeft = max(maxLeft, height[left])
-                water += maxLeft - height[left]
-            
-            elif maxRight < maxLeft:
+            else:
+                rightMax = max(rightMax, height[right])
+                water += rightMax - height[right]
                 right -= 1
-                maxRight = max(maxRight, height[right])
-                water += maxRight - height[right]
-
         return water
