@@ -10,10 +10,10 @@ class Solution:
         rightMax = height[right]
 
         while left < right:
-            if height[left] <= height[right]:
+            if leftMax <= rightMax:
+                left += 1
                 leftMax = max(leftMax, height[left])
                 water += leftMax - height[left]
-                left += 1
             else:
                 rightMax = max(rightMax, height[right])
                 water += rightMax - height[right]
