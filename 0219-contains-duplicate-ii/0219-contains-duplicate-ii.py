@@ -4,9 +4,9 @@ class Solution:
         left = 0
         for right in range(0, len(nums)):
             if right - left > k:
-               window.remove(nums[left])
-               left += 1
+                window.remove(nums[left])
+                left += 1
             if nums[right] in window:
                 return True
             window.add(nums[right])
-        return False 
+        return False
