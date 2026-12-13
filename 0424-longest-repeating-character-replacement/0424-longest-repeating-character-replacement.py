@@ -2,12 +2,14 @@ class Solution:
     def characterReplacement(self, s: str, k: int) -> int:
         maxLength = 0
         charMap = {}
-        
         left = 0
+        
         for right in range(0, len(s)):
             charMap[s[right]] = 1 + charMap.get(s[right], 0)
-            while((right - left + 1) - max(charMap.values()) > k):
+            while (right - left + 1) - max(charMap.values()) > k:
                 charMap[s[left]] -= 1
                 left += 1
-            maxLength = max(maxLength, (right - left + 1))
+            maxLength = max(maxLength, right - left + 1)
         return maxLength
+
+        
